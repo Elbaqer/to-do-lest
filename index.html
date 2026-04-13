@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern To-Do List</title>
+    <meta name="description" content="A clean, responsive, and minimalist To-Do list application built with vanilla HTML, CSS, and JavaScript.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for the Delete Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>My Tasks</h1>
+            <p>Stay organized and productive</p>
+        </header>
+
+        <section class="input-section">
+            <div class="input-group">
+                <input type="text" id="todo-input" placeholder="Add a new task..." aria-label="New task description">
+                <button id="add-btn">
+                    <i class="fas fa-plus" style="margin-right: 8px;"></i>
+                    Add
+                </button>
+            </div>
+        </section>
+
+        <ul id="todo-list" class="todo-list">
+            <!-- Tasks will be injected here by JavaScript -->
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
